@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 2026 - Gota Sustentável</title>
+   
+</head>
+<body>
+
+    <header>
+        <h1>Agrinho 2026: Gota Sustentável</h1>
+        <p>Agro Forte, Futuro Sustentável — O Equilíbrio na Conservação da Água</p>
+    </header>
+
+    <main>
+        
+        <section>
+            <h2>O Desafio da Água no Campo</h2>
+            <p>Produzir alimentos para uma população crescente e, ao mesmo tempo, preservar as fontes de água doce é o maior desafio do agro moderno. A agricultura do futuro não busca apenas produzir mais, mas produzir com inteligência, mantendo o equilíbrio perfeito com o meio ambiente.</p>
+        </section>
+
+        <section>
+            <h2>Tecnologias de Conservação Hídrica</h2>
+            <ul class="tips-list">
+                <li><strong>Irrigação por Gotejamento:</strong> Aplica a água diretamente na raiz da planta, reduzindo a evaporação em até 90%.</li>
+                <li><strong>Plantio Direto:</strong> A palhada sobre o solo mantém a umidade da terra por muito mais tempo, diminuindo a necessidade de regas.</li>
+                <li><strong>Sensores de Umidade de Solo:</strong> Tecnologias que avisam o produtor o momento exato em que a planta precisa de água, evitando desperdícios.</li>
+                <li><strong>Cisternas e Reuso:</strong> Captação da água da chuva nos galpões da fazenda para limpeza e uso em atividades secundárias.</li>
+            </ul>
+        </section>
+
+        <section class="calc-container">
+            <h2>Calculadora de Economia de Água</h2>
+            <p style="margin-bottom: 1rem;">Descubra quanta água pode ser economizada ao trocar a irrigação tradicional por aspersão pelo sistema de gotejamento eficiente em um hectare.</p>
+            
+            <div class="form-group">
+                <label for="dias">Quantos dias durará o ciclo da sua cultura (ex: 90 dias)?</label>
+                <input type="number" id="dias" placeholder="Digite o número de dias" min="1">
+            </div>
+
+            <button onclick="calcularEconomia()">Calcular Economia</button>
+
+            <div id="resultado">
+                <h3>Resultado Estimado:</h3>
+                <p id="texto-resultado"></p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Projeto desenvolvido para o Concurso Agrinho 2026 — Focando na Sustentabilidade do Nosso Planeta.</p>
+    </footer>
+
+</body>
+</html>
